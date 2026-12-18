@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nordic Shine – premium bilpleie på Lambertseter.">
+<title>Nordic Shine | Premium Car Care</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#090909;color:#eee;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #40331d;gap:15px;flex-wrap:wrap}
+.logo{color:#d4b16a;font-size:23px;font-weight:bold;letter-spacing:3px}nav{display:flex;gap:18px;flex-wrap:wrap}nav a,footer a{color:#d4b16a;text-decoration:none;font-size:13px}
+.hero{text-align:center;padding:110px 20px;background:linear-gradient(#0009,#000d),url('https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1600') center/cover}
+.hero h1{font-size:clamp(34px,6vw,58px);letter-spacing:4px}.gold,.sub{color:#d4b16a}.hero p{color:#ddd;letter-spacing:2px}
+.btn{display:inline-block;background:#d4b16a;color:#111;padding:14px 25px;text-decoration:none;font-weight:bold;margin:12px 5px;border:0;cursor:pointer}
+section{padding:65px 8%;text-align:center}h2{font-size:30px;letter-spacing:2px}
+.services,.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:35px}
+.card{background:#151515;border:1px solid #393022;padding:27px;border-radius:5px}.card h3{color:#d4b16a}.price{font-size:26px;color:#d4b16a;font-weight:bold}.card p{color:#bbb;line-height:1.5}
+.note{color:#aaa;font-size:13px;line-height:1.6}
+form{max-width:520px;margin:30px auto;text-align:left}input,select,textarea{width:100%;padding:14px;margin:8px 0 18px;background:#171717;color:white;border:1px solid #51432b;border-radius:3px}label{color:#d4b16a}
+footer{padding:35px 15px;text-align:center;background:#111;color:#aaa;line-height:1.8}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center}.hero{padding:85px 15px}section{padding:50px 6%}}
+</style>
+</head>
+<body>
+<header><div class="logo">NORDIC SHINE</div><nav><a href="#services">TJENESTER</a><a href="#prices">PRISER</a><a href="#booking">BESTILL</a></nav></header>
+<main>
+<div class="hero"><p class="gold">PREMIUM CAR CARE · LAMBERTSETER</p><h1>YOUR CAR.<br><span class="gold">OUR PASSION.</span></h1><p>DETAILING • QUALITY • PERFECTION</p><a class="btn" href="#booking">BESTILL NÅ</a></div>
+<section id="services"><p class="sub">WHAT WE OFFER</p><h2>VÅRE TJENESTER</h2><div class="services">
+<div class="card"><h3>Utvendig vask</h3><p>Grundig vask av bilens eksteriør.</p></div>
+<div class="card"><h3>Innvendig vask</h3><p>Rengjøring og oppfriskning av kupeen.</p></div>
+<div class="card"><h3>Full vask</h3><p>Komplett rengjøring innvendig og utvendig.</p></div>
+<div class="card"><h3>Premium detailing</h3><p>Eksklusiv bilpleie etter avtale.</p></div>
+<div class="card"><h3>Felgrens</h3><p>Grundig rengjøring av felger.</p></div>
+<div class="card"><h3>Interiørrens</h3><p>Ekstra grundig rengjøring av interiøret.</p></div>
+</div></section>
+<section id="prices"><p class="sub">TRANSPARENT PRICING</p><h2>VÅRE PRISER</h2><div class="prices">
+<div class="card"><h3>Utvendig vask</h3><div class="price">199 kr</div></div>
+<div class="card"><h3>Innvendig vask</h3><div class="price">249 kr</div></div>
+<div class="card"><h3>Full vask</h3><div class="price">399 kr</div></div>
+<div class="card"><h3>Premium detailing</h3><div class="price">Tilbud</div></div>
+<div class="card"><h3>Felgrens</h3><div class="price">Kontakt oss</div></div>
+<div class="card"><h3>Interiørrens</h3><div class="price">Kontakt oss</div></div>
+</div><p class="note">Endelig pris avtales etter bilens størrelse og tilstand.</p></section>
+<section id="booking"><p class="sub">BOOK YOUR EXPERIENCE</p><h2>BESTILL TIME</h2><p>Send en forespørsel, så avtaler vi tidspunkt.</p>
+<form id="bookingForm"><label for="name">Navn</label><input id="name" required placeholder="Ditt navn">
+<label for="customerPhone">Telefon</label><input id="customerPhone" required placeholder="Ditt telefonnummer">
+<label for="service">Velg tjeneste</label><select id="service"><option>Utvendig vask</option><option>Innvendig vask</option><option>Full vask</option><option>Premium detailing</option><option>Felgrens</option><option>Interiørrens</option></select>
+<label for="date">Ønsket dato</label><input id="date" type="date" required>
+<label for="details">Bil / ekstra informasjon</label><textarea id="details" rows="4" placeholder="Bilmodell og eventuelle ønsker"></textarea>
+<button class="btn" type="submit">SEND BESTILLINGSFORESPØRSEL</button><p class="note">Knappen åpner e-postprogrammet ditt med forespørselen ferdig utfylt. Bestillingen er ikke bekreftet før dere har avtalt tidspunkt.</p></form></section>
+</main>
+<footer><h2 class="gold">NORDIC SHINE</h2><p>PREMIUM CAR CARE · LAMBERTSETER</p><p>Telefon: <a href="tel:48434224">48434224</a></p><p>E-post: <a href="mailto:shinenordic0@gmail.com">shinenordic0@gmail.com</a></p><p>Instagram: <a href="https://instagram.com/nordicshinedetailing">@nordicshinedetailing</a></p><p>© 2026 Nordic Shine</p></footer>
+<script>
+document.getElementById('bookingForm').addEventListener('submit',function(e){e.preventDefault();const v=id=>document.getElementById(id).value;const subject=encodeURIComponent('Bestillingsforespørsel – Nordic Shine');const body=encodeURIComponent('Navn: '+v('name')+'\nTelefon: '+v('customerPhone')+'\nTjeneste: '+v('service')+'\nØnsket dato: '+v('date')+'\nInformasjon: '+v('details'));window.location.href='mailto:shinenordic0@gmail.com?subject='+subject+'&body='+body;});
+</script>
+</body></html>
